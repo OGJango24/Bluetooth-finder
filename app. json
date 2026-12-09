@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Bluetooth Finder",
+    "slug": "bluetooth-finder",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.antwone.bluetoothfinder",
+      "permissions": [
+        "android.permission.BLUETOOTH",
+        "android.permission.BLUETOOTH_ADMIN",
+        "android.permission.BLUETOOTH_SCAN",
+        "android.permission.BLUETOOTH_CONNECT",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "react-native-ble-plx",
+        {
+          "isBackgroundEnabled": false,
+          "modes": ["central"],
+          "bluetoothAlwaysPermission": "Allow Bluetooth Finder to scan and locate nearby audio headsets and Bluetooth devices."
+        }
+      ]
+    ]
+  }
+}
